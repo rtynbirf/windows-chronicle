@@ -1,24 +1,38 @@
 <div align="center">
-  <img src="banner.png" alt="windows-chronicle — Полная хроника Microsoft Windows 1985–2026" width="100%">
+
+<a href="https://github.com/rtynbirf/windows-chronicle"><img src="banner.png" width="100%" alt="windows-chronicle — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
 </div>
 
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
-  <img src="repo-muse.svg" width="100%" alt="Муза windows-chronicle: мастерская АРКАДА ЭПОХ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/windows-chronicle@main/repo-muse.svg" width="100%" alt="Муза windows-chronicle: мастерская АРКАДА ЭПОХ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
   <br/>
-  <img src="forge-divider.svg" width="62%" alt="делитель мастерской АРКАДА ЭПОХ" />
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/windows-chronicle@main/forge-divider.svg" width="62%" alt="делитель мастерской АРКАДА ЭПОХ" />
 </div>
 <!--ФОРЖ:МУЗА:КОНЕЦ-->
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы windows-chronicle: строение файлов, лексикон, числа — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы windows-chronicle №61 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 95 | 27 | 62 | 2026-11-16 | 1 |
+| 105 | 31 | 1 | 2026-11-28 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# windows-chronicle
+
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/windows-chronicle@main/.github/social-preview.png" alt="windows-chronicle" width="100%"></p>
+
+<div align="center">
+  <img src="banner.png" alt="windows-chronicle — Полная хроника Microsoft Windows 1985–2026" width="100%">
+</div>
+
+
+
+
 
 
 

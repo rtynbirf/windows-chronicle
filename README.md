@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/windows-chronicle"><img src="banner.png" width="100%" alt="windows-chronicle — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/windows-chronicle@main/repo-muse.svg" width="100%" alt="Муза windows-chronicle: мастерская АРКАДА ЭПОХ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 105 | 31 | 92 | 2026-11-28 | 1 |
+| 110 | 34 | 106 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# windows-chronicle
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/windows-chronicle"><img src="banner.png" width="100%" alt="windows-chronicle — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # windows-chronicle
 
